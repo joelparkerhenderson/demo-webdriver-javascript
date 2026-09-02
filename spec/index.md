@@ -59,8 +59,9 @@ Top-level suite: `describe('Demo WebdriverIO', ...)`.
   `$('#radio-example-1-option-1-id')`, `click()`, asserts `isSelected()`
   is true.
 * `it('should choose a select input option')` —
-  `$('#select-example-1-id')`, `selectByIndex(0)`, logs `getValue()` (this
-  `it` block currently has no assertion on the selected value).
+  `$('#select-example-1-id')`, `selectByIndex(0)`, asserts `getValue()`
+  strictly equals `'a'` (index 0 is
+  `<option id="select-example-1-option-1-id" value="a">alfa</option>`).
 
 ## Acceptance criteria
 

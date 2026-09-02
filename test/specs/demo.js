@@ -164,6 +164,8 @@ describe('Demo WebdriverIO', () => {
             await selectElement.selectByIndex(0);
             const value = await selectElement.getValue();
             console.log('Selected value:', value);
+            // Index 0 is <option id="select-example-1-option-1-id" value="a">alfa</option>.
+            assert.strictEqual(value, 'a');
         });
 
     });
