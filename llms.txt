@@ -1,0 +1,18 @@
+# Demo WebdriverIO JavaScript
+
+> A Mocha/WebdriverIO test suite demonstrating element-locating strategies and form interactions, with real assertions, against https://testingexamples.github.io.
+
+## Docs
+
+- [README](README.md): Install and run instructions for the WebdriverIO/Mocha/ChromeDriver suite.
+- [Spec](spec/index.md): Exact scenario specification — target URL, every selector, and every assertion.
+- [Citation](CITATION.cff): Citation metadata for this software.
+
+## Source
+
+- [demo.js](test/specs/demo.js): The Mocha test spec itself.
+- [wdio.conf.js](wdio.conf.js): WebdriverIO/Mocha configuration, including the base URL.
+
+## Optional
+
+- [AGENTS.md](AGENTS.md): Agent instructions pointer (loaded by CLAUDE.md).
