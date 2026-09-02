@@ -8,7 +8,7 @@
     "demo": "wdio run wdio.conf.js"
   },
   "author": "",
-  "license": "ISC",
+  "license": "(MIT OR Apache-2.0 OR GPL-2.0-only OR GPL-3.0-only OR BSD-3-Clause)",
   "type": "module",
   "dependencies": {
     "@wdio/cli": "^9.0.0",
