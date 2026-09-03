@@ -12,9 +12,9 @@ authors:
     orcid: 'https://orcid.org/0009-0000-4681-282X'
 identifiers:
   - type: url
-    value: 'https://github.com/joelparkerhenderson/demo-webdriver-javascript/'
+    value: 'https://github.com/joelparkerhenderson/demo-webdriverio-javascript/'
     description: Demo WebdriverIO JavaScript
-repository-code: 'https://github.com/joelparkerhenderson/demo-webdriver-javascript/'
+repository-code: 'https://github.com/joelparkerhenderson/demo-webdriverio-javascript/'
 abstract: >-
   Demo WebdriverIO JavaScript
 license: See license file

@@ -1,9 +1,9 @@
 ---
-name: demo-webdriver-javascript
-description: Explains and adapts the demo-webdriver-javascript Mocha/WebdriverIO test suite (real assertions for locating elements by id/name/class/link-text/xpath and interacting with a text input, checkbox, radio, and select) against https://testingexamples.github.io; invoke when asked to run, explain, extend, or port this suite, or to adapt it to a different site or WebdriverIO version.
+name: demo-webdriverio-javascript
+description: Explains and adapts the demo-webdriverio-javascript Mocha/WebdriverIO test suite (real assertions for locating elements by id/name/class/link-text/xpath and interacting with a text input, checkbox, radio, and select) against https://testingexamples.github.io; invoke when asked to run, explain, extend, or port this suite, or to adapt it to a different site or WebdriverIO version.
 ---
 
-This skill covers the `demo-webdriver-javascript` repo: a real Mocha test
+This skill covers the `demo-webdriverio-javascript` repo: a real Mocha test
 suite (`test/specs/demo.js`, run via WebdriverIO's test runner and
 configured in `wdio.conf.js`) that demonstrates and asserts the core
 WebdriverIO selector strategies (`$('#id')`, `$('[name="..."]')`,

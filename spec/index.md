@@ -1,4 +1,4 @@
-# Spec: demo-webdriver-javascript
+# Spec: demo-webdriverio-javascript
 
 ## Summary
 

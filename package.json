@@ -1,5 +1,5 @@
 {
-  "name": "demo-webdriver-javascript",
+  "name": "demo-webdriverio-javascript",
   "version": "1.0.0",
   "description": "Demo WebdriverIO JavaScript",
   "main": "wdio.conf.js",

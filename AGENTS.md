@@ -1,4 +1,4 @@
-# Agent instructions: demo-webdriver-javascript
+# Agent instructions: demo-webdriverio-javascript
 
 Demo WebdriverIO JavaScript is a small Mocha-based WebdriverIO test suite
 (`test/specs/demo.js`) that demonstrates locating elements on

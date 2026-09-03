@@ -1,8 +1,8 @@
 {
-  "name": "demo-webdriver-javascript",
+  "name": "demo-webdriverio-javascript",
   "summary": "A Mocha/WebdriverIO test suite demonstrating element-locating strategies and form interactions, with real assertions, against https://testingexamples.github.io.",
   "description": "A real Mocha test suite (test/specs/demo.js, configured via wdio.conf.js) that locates elements by id, name, class, link text, and XPath, then fills a text input, checks a checkbox, checks a radio button, and selects a dropdown option, asserting on each step.",
-  "repository": "https://github.com/joelparkerhenderson/demo-webdriver-javascript/",
+  "repository": "https://github.com/joelparkerhenderson/demo-webdriverio-javascript/",
   "license": "GPL-2.0-or-later",
   "sections": [
     {

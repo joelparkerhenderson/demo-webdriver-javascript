@@ -4,7 +4,7 @@
 //
 // ## Tracking
 //
-//   * Package: demo-webdriver-javascript
+//   * Package: demo-webdriverio-javascript
 //   * Version: 1.0.0
 //   * Created: 2025-01-22T00:00:00Z
 //   * Updated: 2025-01-22T00:00:00Z
